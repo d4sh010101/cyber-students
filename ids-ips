@@ -1,3 +1,25 @@
+Intrusion Detection / Prevention Systems
+
+Snort (IDS/IPS)
 https://www.snort.org/
+
+Suricata (IDS/IPS/NSM)
 https://suricata.io/
+
+OSSEC (Host-based IDS)
 https://www.ossec.net/about/
+
+Zeek (Network Security Monitor)
+https://zeek.org/
+
+Security Onion (IDS/NSM platform)
+https://securityonionsolutions.com/
+
+Wazuh (SIEM + IDS)
+https://wazuh.com/
+
+AIDE (File integrity / HIDS)
+https://aide.github.io/
+
+Fail2ban (Intrusion prevention)
+https://www.fail2ban.org/
